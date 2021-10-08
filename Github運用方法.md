@@ -19,3 +19,15 @@
 - refactor: (refactoring production code, eg. renaming a variable)
 - test: (adding missing tests, refactoring tests; no production code change)
 - chore: (updating grunt tasks etc; no production code change)
+
+
+## 運用
+
+① `feature`ブランチは`development`から切る
+
+② `development`へのマージは`create a merge commit`
+
+③ `main`へのマージは`squash merge`
+
+④ 緊急度の高いバグは`hotfix`ブランチを`main`から切って、直接mainへ`squash merge`
+
